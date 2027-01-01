@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopassist-ecommerce-support-agent"
+version = "0.1.0"
+description = "A routed AI customer-support prototype for ecommerce"
+requires-python = ">=3.12"
+dependencies = [
+    "openai==2.8.0",
+    "openai-agents==0.6.0",
+    "pydantic==2.12.3",
+    "python-dotenv==1.2.2",
+]
+
+[tool.setuptools]
+packages = ["shopassist"]
