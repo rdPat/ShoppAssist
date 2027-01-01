@@ -62,6 +62,16 @@ These are live model checks and use API quota. The sample order data and FAQ con
 
 This is a functional agent-routing prototype, not a production customer-support service. Orders are held in memory and reset when the process exits. Complaint intake only returns a mock confirmation. There is no authentication, persistent database, payment processing, or real order-management integration. The guardrail is model-based and cannot guarantee detection of every unsafe request.
 
-## Background and attribution
+Now how you can use it  do as follows---------------
 
-This portfolio project grew from an ecommerce-support agent learning exercise in OpenAI Customer Education's [builder-bootcamp](https://github.com/openai-customer-education/builder-bootcamp). The current package, routing setup, tools, and project structure were adapted and extended for this prototype. The original source is credited here rather than presented as wholly original source material.
+cd shopassist
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e .
+Copy-Item .env.example .env
+notepad .env
+
+then 
+python -m shopassist.agent
+then 
+python -m shopassist.test_cancelorder
